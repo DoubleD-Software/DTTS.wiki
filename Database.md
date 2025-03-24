@@ -1,5 +1,3 @@
-# Database
-
 The database is a simple SQLite implementation on the ESP32 which is written to the connected SD card.
 
 ## Schema

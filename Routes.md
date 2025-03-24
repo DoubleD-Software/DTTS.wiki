@@ -1,4 +1,3 @@
-# Routes
 ## Frontend routes
 These routes just return HTML and shall be requested with the **GET** method. The backend does not fill templates with data. All data is gathered afterwards through an additional REST API request.
 
